@@ -29,8 +29,10 @@ Cela concerne notamment :
 /config
 /economyconfig
 /rpcreate
+/rphealth
 /audit
 /health
+/servers
 ```
 
 Si tu n’as pas les permissions nécessaires, ces commandes peuvent ne pas être disponibles ou être refusées.

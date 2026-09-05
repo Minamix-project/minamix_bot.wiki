@@ -22,7 +22,7 @@ La commande `/work` permet de gagner des coins.
 /work
 ```
 
-Cette commande peut être utilisée une fois par semaine. 
+Le délai entre deux utilisations de `/work` dépend de la configuration économique du serveur.
 
 Accès : Utilisateur
 
@@ -82,19 +82,19 @@ Accès : Utilisateur
 
 ## Historique des transactions
 
-La commande `/transactions` permet de consulter l’historique économique.
+La commande `/transactions` permet de consulter ton historique économique.
 
 ```text
 /transactions
 ```
 
-Il est également possible de consulter l’historique d’un autre membre :
+Les administrateurs peuvent également consulter l’historique d’un autre membre :
 
 ```text
 /transactions @utilisateur
 ```
 
-Accès : Utilisateur
+Accès : Utilisateur pour son propre historique. Administrateur pour consulter un autre membre.
 
 ## Administration de l’économie
 

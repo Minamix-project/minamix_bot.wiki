@@ -33,8 +33,10 @@ Exemples de commandes concernées :
 /economyconfig
 /addantispam
 /rpcreate
+/rphealth
 /audit
 /health
+/servers
 ```
 
 ## Un rôle nommé Admin suffit-il ?

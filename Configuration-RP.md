@@ -104,6 +104,20 @@ Commande :
 
 Minamix demande quel personnage supprimer puis affiche une confirmation avant d’effectuer l’action.
 
+## Vérifier l’état des personnages
+
+Les administrateurs peuvent utiliser :
+
+```text
+/rphealth
+```
+
+Cette commande permet de repérer les personnages dont l’image n’est plus correctement référencée ou qui utilisent encore une ancienne fiche.
+
+Pour plus de détails :
+
+[Diagnostic](Diagnostic)
+
 ## Nax
 
 Chaque personnage possède son propre solde Nax.
@@ -135,6 +149,7 @@ Voir :
 | `/rpedit` | Modifier un personnage |
 | `/rpimage` | Changer son image |
 | `/rpdelete` | Supprimer un personnage |
+| `/rphealth` | Vérifier l’état des personnages RP |
 | `/addnax` | Ajouter des Nax |
 | `/removenax` | Retirer des Nax |
 

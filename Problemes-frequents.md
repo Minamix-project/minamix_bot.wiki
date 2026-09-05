@@ -120,6 +120,14 @@ Vérifie que le fichier envoyé est bien une image.
 
 Lors de la création d’un personnage avec `/rpcreate`, l’image ne peut pas dépasser 8 Mo.
 
+Un administrateur peut également utiliser :
+
+```text
+/rphealth
+```
+
+pour vérifier les personnages dont l’image doit être mise à jour.
+
 ## Un préfixe RP est refusé
 
 Le préfixe peut être :

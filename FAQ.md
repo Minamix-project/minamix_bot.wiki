@@ -130,6 +130,20 @@ Non. La commande `/rpcreate` fait partie des commandes administrateur de Minamix
 
 Un administrateur doit créer le personnage pour toi.
 
+## Comment vérifier les personnages RP ?
+
+Un administrateur peut utiliser :
+
+```text
+/rphealth
+```
+
+Cette commande vérifie les personnages RP et signale notamment les images qui doivent être renvoyées.
+
+Voir :
+
+[Diagnostic](Diagnostic)
+
 ## Comment lancer un dé ?
 
 Exemple simple :

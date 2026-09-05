@@ -6,6 +6,7 @@ Cette page regroupe les principales commandes disponibles dans Minamix.
 
 | Commande | Fonction |
 |---|---|
+| `/help` | Afficher l’aide interactive |
 | `/afk` | Signaler une absence |
 | `/back` | Mettre fin à son absence |
 | `/status` | Voir l’état et la version du bot |
@@ -16,7 +17,7 @@ Cette page regroupe les principales commandes disponibles dans Minamix.
 | `/buy` | Acheter un article |
 | `/leaderboard` | Voir le classement économique |
 | `/discoveries` | Voir ses découvertes |
-| `/transactions` | Voir l’historique économique |
+| `/transactions` | Voir son historique économique |
 | `/roll` | Lancer des dés |
 | `/rplist` | Voir les personnages RP |
 | `/rpbourse` | Voir la bourse Nax d’un personnage |
@@ -45,6 +46,7 @@ Cette page regroupe les principales commandes disponibles dans Minamix.
 | `/audit` | Voir le journal d’audit |
 | `/health` | Vérifier l’état du bot |
 | `/backupstatus` | Vérifier les sauvegardes |
+| `/servers` | Voir les serveurs autorisés |
 | `/economyconfig` | Configurer l’économie |
 | `/addmoney` | Ajouter des coins |
 | `/removemoney` | Retirer des coins |
@@ -60,6 +62,7 @@ Cette page regroupe les principales commandes disponibles dans Minamix.
 | `/rpedit` | Modifier un personnage RP |
 | `/rpimage` | Modifier son image |
 | `/rpdelete` | Supprimer un personnage RP |
+| `/rphealth` | Vérifier les personnages et leurs images RP |
 
 Voir aussi :
 

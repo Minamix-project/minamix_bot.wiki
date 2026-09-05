@@ -69,6 +69,7 @@ Voir :
 | `/rpedit` | Modifier un personnage |
 | `/rpimage` | Modifier son image |
 | `/rpdelete` | Supprimer un personnage |
+| `/rphealth` | Vérifier l’état des personnages RP |
 
 Voir :
 
@@ -87,6 +88,7 @@ Voir :
 | `/audit` | Consulter l’audit |
 | `/health` | Vérifier l’état du bot |
 | `/backupstatus` | Vérifier les sauvegardes |
+| `/servers` | Voir les serveurs autorisés |
 
 Voir :
 

@@ -6,6 +6,7 @@ Cette page regroupe les commandes accessibles aux membres du serveur.
 
 | Commande | Fonction |
 |---|---|
+| `/help` | Afficher l’aide interactive |
 | `/afk` | Signaler une absence |
 | `/back` | Indiquer son retour |
 | `/status` | Voir l’état du bot |
@@ -25,7 +26,7 @@ Documentation :
 | `/buy` | Acheter un article |
 | `/leaderboard` | Voir le classement |
 | `/discoveries` | Voir ses découvertes |
-| `/transactions` | Consulter les transactions |
+| `/transactions` | Consulter son historique économique |
 
 Documentation :
 

@@ -19,6 +19,20 @@ La commande affiche plusieurs informations :
 - la version actuelle du bot ;
 - le nombre de serveurs autorisés. 
 
+## Voir les serveurs autorisés
+
+Utilise :
+
+```text
+/servers
+```
+
+Accès : Administrateur
+
+Cette commande affiche les serveurs autorisés à utiliser Minamix.
+
+Pour chaque serveur, Minamix indique s’il est actuellement reconnu par le bot.
+
 ## Latence Discord
 
 La latence est affichée en millisecondes.
@@ -67,6 +81,27 @@ Si une fonction ne se comporte pas correctement, commence également par utilise
 
 Cela permet de vérifier que les salons utilisés par Minamix existent toujours.
 
+## Vérifier les personnages RP
+
+Utilise :
+
+```text
+/rphealth
+```
+
+Accès : Administrateur
+
+Cette commande vérifie l’état des personnages RP et de leurs références d’image.
+
+Elle affiche notamment :
+
+- le nombre total de personnages ;
+- le nombre de références d’image valides ;
+- les personnages dont l’image doit être renvoyée ;
+- les anciens personnages dont la fiche n’est pas entièrement suivie par Minamix.
+
+Si un personnage est signalé comme nécessitant une nouvelle image, utilise `/rpimage`.
+
 ## En cas de problème avec une commande
 
 Tu peux vérifier dans cet ordre :
@@ -86,7 +121,9 @@ Si le problème continue, consulte :
 | Commande | Fonction |
 |---|---|
 | `/health` | Vérifier l’état général du bot |
+| `/servers` | Voir les serveurs autorisés |
 | `/backupstatus` | Vérifier la dernière sauvegarde |
+| `/rphealth` | Vérifier les personnages et images RP |
 | `/config` | Vérifier la configuration |
 | `/seterrorlogs` | Définir le salon des erreurs |
 
