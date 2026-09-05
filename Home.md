@@ -1,140 +1,136 @@
-# Minamix — Wiki utilisateur
+# Minamix
 
-Bienvenue sur le wiki officiel de **Minamix**.
+Bienvenue sur le wiki officiel de **Minamix**, un bot Discord proposant des fonctions d’économie, de modération, d’absences et de roleplay.
 
-Minamix est un bot Discord pensé pour les communautés, avec des fonctions de gestion, d’économie, de roleplay et de modération.
+Cette documentation est destinée aux membres et aux administrateurs de serveurs utilisant Minamix.
 
-Ce wiki est destiné aux **utilisateurs** et aux **administrateurs de serveur**.
-Il ne contient pas de documentation destinée aux développeurs.
+## Commencer
 
-## Bien démarrer
+Si tu découvres Minamix :
 
-Tu découvres Minamix ?
+[Bien démarrer](Bien-demarrer)
 
-Commence ici :
+Pour ajouter Minamix à un serveur :
 
-* [Bien démarrer](Bien-demarrer)
-* [Ajouter Minamix à un serveur](Ajouter-Minamix)
-* [Permissions nécessaires](Permissions)
-* [Toutes les commandes](Commandes)
+[Ajouter Minamix](Ajouter-Minamix)
 
-## Je suis utilisateur
+Pour comprendre les accès nécessaires :
 
-Retrouve les fonctions utilisables au quotidien.
+[Permissions](Permissions)
 
-### Commandes générales
+## Commandes utilisateur
 
-AFK, absences, activité et autres fonctions générales.
+Les membres disposent notamment de commandes pour :
 
-➡️ [Commandes générales](Commandes-generales)
+- signaler une absence ;
+- consulter leur solde ;
+- gagner des coins ;
+- utiliser la boutique ;
+- consulter les classements ;
+- gérer leur utilisation du système RP ;
+- lancer des dés.
 
-### 💰 Économie
+Voir :
 
-Consulte ton argent, utilise la boutique, achète des objets et découvre les différentes fonctions économiques de Minamix.
+[Commandes utilisateur](Commandes-utilisateur)
 
-➡️ [Économie](Economie)
+## Économie
 
-### 🛒 Boutique et objets
+Minamix possède un système économique propre à chaque serveur.
 
-Découvre le fonctionnement de la boutique, des achats et des objets.
+Tu peux notamment :
 
-➡️ [Boutique et objets](Boutique-et-objets)
+- consulter ton solde avec `/balance` ;
+- gagner des coins avec `/work` ;
+- afficher la boutique avec `/shop` ;
+- acheter des articles avec `/buy` ;
+- consulter le classement avec `/leaderboard`.
 
-### 🎭 Roleplay
+Documentation :
 
-Minamix propose plusieurs outils destinés aux serveurs RP.
+[Économie](Economie)  
+[Boutique et objets](Boutique-et-objets)
 
-➡️ [Roleplay](Roleplay)
+## Roleplay
 
-### 👤 Personnages RP
+Minamix propose également plusieurs fonctions pour les serveurs RP :
 
-Crée, consulte et modifie tes personnages RP.
+- personnages ;
+- préfixes ;
+- images ;
+- bourse Nax ;
+- jets de dés.
 
-➡️ [Personnages RP](Personnages-RP)
+Documentation :
 
-### 🎲 Dés et outils RP
+[Roleplay](Roleplay)  
+[Personnages RP](Personnages-RP)  
+[Dés et outils RP](Des-et-outils-RP)
 
-Utilise les commandes de dés et les autres outils destinés au roleplay.
+## Administration
 
-➡️ [Dés et outils RP](Des-et-outils-RP)
+Les membres disposant des permissions d’administration peuvent accéder aux fonctions de gestion du serveur.
 
+Cela comprend notamment :
 
-## Je suis administrateur
+- les avertissements ;
+- l’anti-spam ;
+- la configuration des salons ;
+- l’administration économique ;
+- la gestion des personnages RP ;
+- les logs ;
+- le journal d’audit ;
+- les outils de diagnostic.
 
-Cette partie concerne la configuration et la gestion de Minamix sur un serveur Discord.
+Voir :
 
-### ⚙️ Configuration
+[Commandes administrateur](Commandes-admin)
 
-Configure les différentes fonctions de Minamix sur ton serveur.
+## Configuration
 
-➡️ [Configuration](Configuration)
+Pour configurer Minamix :
 
-### 🛡️ Modération
+[Configuration](Configuration)
 
-Retrouve les commandes et outils de modération.
+Pages associées :
 
-➡️ [Modération](Moderation)
+- [Modération](Moderation)
+- [Anti-spam](Anti-spam)
+- [Administration de l’économie](Administration-economie)
+- [Salons ignorés et exceptions](Exceptions)
+- [Configuration RP](Configuration-RP)
+- [Logs et audit](Logs-et-audit)
+- [Diagnostic](Diagnostic)
 
-### 🚨 Anti-spam
+## Toutes les commandes
 
-Configure les salons concernés par le système anti-spam.
+Pour avoir une vue rapide de toutes les commandes :
 
-➡️ [Anti-spam](Anti-spam)
+[Toutes les commandes](Commandes)
 
-### 💰 Administration de l’économie
+Tu peux également utiliser directement sur Discord :
 
-Configure l’économie du serveur, les soldes, les objets, les grades et les autres paramètres économiques.
+```text
+/help
+```
 
-➡️ [Administration de l’économie](Administration-economie)
+## Besoin d’aide ?
 
-### 🎭 Configuration RP
+Commence par consulter :
 
-Configure les fonctions roleplay et les salons associés.
+[FAQ](FAQ)
 
-➡️ [Configuration RP](Configuration-RP)
+Si quelque chose ne fonctionne pas :
 
-### 📋 Logs et audit
+[Problèmes fréquents](Problemes-frequents)
 
-Configure et consulte les différentes fonctions de logs et d’audit.
+Pour signaler un problème :
 
-➡️ [Logs et audit](Logs-et-audit)
+[Signaler un bug](Signaler-un-bug)
 
-### 🩺 Diagnostic
+## Liens utiles
 
-Vérifie l’état de certaines fonctions de Minamix et les informations utiles au diagnostic.
-
-➡️ [Diagnostic](Diagnostic)
-
-## Référence des commandes
-
-Tu connais déjà Minamix et tu cherches simplement une commande ?
-
-* [Toutes les commandes](Commandes)
-* [Commandes utilisateur](Commandes-utilisateur)
-* [Commandes administrateur](Commandes-admin)
-* [Permissions des commandes](Permissions-commandes)
-
-Chaque commande indique son niveau d’accès :
-
-**👤 Utilisateur** — accessible aux membres du serveur
-**🛡️ Modérateur** — nécessite des permissions de modération
-**⚙️ Administrateur** — réservé à la configuration ou à l’administration
-
-## ❓ Besoin d’aide ?
-
-Si une commande ne fonctionne pas ou si Minamix ne répond pas comme prévu :
-
-* [FAQ](FAQ)
-* [Résolution des problèmes](Problemes-frequents)
-* [Permissions](Permissions)
-* [Signaler un bug](Signaler-un-bug)
-
-
-## 🔗 Liens utiles
-
-* [[Dépôt GitHub de Minamix](https://github.com/Minamix-project/minamix_bot)](https://github.com/Minamix-project/minamix_bot)
-* [Changelog](Changelog)
-
-
-> Cette documentation concerne l’utilisation de Minamix.
-> Les fonctions disponibles peuvent évoluer avec les nouvelles versions du bot.
+- [Commandes utilisateur](Commandes-utilisateur)
+- [Commandes administrateur](Commandes-admin)
+- [Permissions des commandes](Permissions-commandes)
+- [Permissions](Permissions)
