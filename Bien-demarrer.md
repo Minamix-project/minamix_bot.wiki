@@ -18,8 +18,6 @@ dans un salon Discord où Minamix est présent.
 
 Discord affichera automatiquement les commandes disponibles.
 
----
-
 ## 2. Certaines commandes sont réservées
 
 Toutes les commandes ne sont pas accessibles à tout le monde.
